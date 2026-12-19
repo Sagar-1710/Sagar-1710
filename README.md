@@ -49,11 +49,7 @@ sagar@github:~$ echo "Always building something new"
  
 <div align="center">
  
-<a href="https://github.com/Sagar-1710"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/output/github-snake.svg" />
-</picture></a>
+<a href="https://github.com/Sagar-1710"><img src="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/output/github-snake-dark.svg" alt="snake animation" /></a>
  
 </div>
  
@@ -63,7 +59,7 @@ sagar@github:~$ echo "Always building something new"
  
 <div align="center">
  
-<a href="https://github.com/Sagar-1710"><img src="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/main/profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%" /></a>
+<a href="https://github.com/Sagar-1710"><img src="https://raw.githubusercontent.com/Sagar-1710/Sagar-1710/main/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" width="100%" /></a>
  
 </div>
  
