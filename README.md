@@ -155,6 +155,9 @@
     <img alt="Projects header" src="https://capsule-render.com/render?type=waving&color=0:1a0b2e,1:0d3b66,2:3a0ca3,3:ff0066&height=60&section=footer&text= PROJECTS &fontColor=ffffff,c0c0c0&fontSize=28&animation=cylinder" />
   </picture>
 </h2>
+<p align="center">
+  See the full project breakdown in <a href="FEATURED-WORK.md">FEATURED-WORK.md</a>.
+</p>
 
 <p align="center">
   <a href="https://github.com/Sagar-1710" target="_blank">
