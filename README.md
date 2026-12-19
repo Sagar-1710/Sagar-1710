@@ -8,7 +8,6 @@
  
 <a href="https://github.com/Sagar-1710"><img src="https://komarev.com/ghpvc/?username=Sagar-1710&label=Profile+Views&color=8a2be2&style=for-the-badge" alt="Views" /></a>
 <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/github/followers/Sagar-1710?style=for-the-badge&logo=github&color=00f7ff&labelColor=0d1117" alt="Followers" /></a>
-<a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/github/search/Sagar-1710/Sagar-1710?style=for-the-badge&color=ff2d95&labelColor=0d1117&label=Hello" alt="Repos" /></a>
  
 </div>
  
@@ -77,18 +76,6 @@ sagar@github:~$ echo "Always building something new 🚀"
 <a href="https://github.com/Sagar-1710"><img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode,vercel,windows&theme=dark" alt="skills" /></a>
  
 </div>
- 
----
- 
-## 🚀 Projects
- 
-| Project | What it does | Stack |
-|---|---|---|
-| 🧠 **[Graph Mentor](https://github.com/Sagar-1710/Graph-Mentor)** | AI (Artificial Intelligence) data analysis app with vector DB (Database) + knowledge graph | <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white" alt="Python" /></a> |
-| 🔐 **[CipherBox](https://github.com/Sagar-1710/CipherBox)** | Windows password manager with encrypted storage and 2FA (Two-Factor Authentication) / OTP (One-Time Password) unlock | <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/badge/-Windows-0078D6?logo=windows&logoColor=white" alt="Windows" /></a> |
-| 📱 **[ScreenBridge](https://github.com/Sagar-1710/ScreenBridge)** | Phone screen mirroring for Windows over USB and Wi-Fi | <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/badge/-Windows-0078D6?logo=windows&logoColor=white" alt="Windows" /></a> |
-| 📒 **[HaziriBook](https://github.com/Sagar-1710/HaziriBook)** | Mobile app to manage daily-wage workers, attendance and payments | <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/badge/-Mobile-3DDC84?logo=android&logoColor=white" alt="Mobile" /></a> |
-| 🌌 **[Astronomy Hackathon](https://github.com/Sagar-1710/Astronomy-Hackathon)** | Open innovation entry for the astronomy hackathon | <a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/badge/-Hackathon-ff2d95" alt="Hackathon" /></a> |
  
 ---
  
