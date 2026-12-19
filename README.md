@@ -23,7 +23,7 @@ sagar@github:~$ cat interests.txt
 > AI (Artificial Intelligence), vector databases, knowledge graphs, desktop apps, hackathons
  
 sagar@github:~$ ls projects/
-> Graph-Mentor/  CipherBox/  ScreenBridge/  HaziriBook/  Astronomy-Hackathon/
+> Graph-Mentor/  CipherBox/  audi_cable/  HaziriBook/ Kelvin/ Hearth/ ScreenBridge
  
 sagar@github:~$ echo "Always building something new"
 ```
