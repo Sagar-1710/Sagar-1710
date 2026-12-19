@@ -1,23 +1,23 @@
 <div align="center">
  
-<a href="https://github.com/Sagar-1710"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sagar%20Chame&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20in%20the%20making&descAlignY=58&descSize=20" alt="header" width="100%"/></a>
+<a href="https://github.com/Sagar-1710"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sagar%20Chame&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=IT%20Student&descAlignY=62&descSize=20" alt="header" width="100%"/></a>
  
-<a href="https://github.com/Sagar-1710"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Sagar;Diploma+Student+%7C+Networking+%2B+Software+Engineering;Building+AI+apps+%26+Windows+software+%F0%9F%9A%80;Turning+crazy+ideas+into+real+projects+%F0%9F%92%A1" alt="typing" /></a>
+<a href="https://github.com/Sagar-1710"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi,+I'm+Sagar;IT+(Information+Technology)+Student;Building+apps+and+Windows+software;Turning+ideas+into+real+projects" alt="typing" /></a>
  
 <br/>
  
-<a href="https://github.com/Sagar-1710"><img src="https://komarev.com/ghpvc/?username=Sagar-1710&label=Profile+Views&color=8a2be2&style=for-the-badge" alt="Views" /></a>
-<a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/github/followers/Sagar-1710?style=for-the-badge&logo=github&color=00f7ff&labelColor=0d1117" alt="Followers" /></a>
+<a href="https://github.com/Sagar-1710"><img src="https://komarev.com/ghpvc/?username=Sagar-1710&label=Profile+Views&color=1f6feb&style=for-the-badge" alt="Views" /></a>
+<a href="https://github.com/Sagar-1710"><img src="https://img.shields.io/github/followers/Sagar-1710?style=for-the-badge&logo=github&color=1f6feb&labelColor=0d1117" alt="Followers" /></a>
  
 </div>
  
 ---
  
-## 🖥️ About Me
+## About Me
  
 ```text
 sagar@github:~$ whoami
-> Sagar Chame, diploma student (Computer Networking + Software Engineering)
+> Sagar Chame, diploma IT (Information Technology) student
  
 sagar@github:~$ cat interests.txt
 > AI (Artificial Intelligence), vector databases, knowledge graphs, desktop apps, hackathons
@@ -25,27 +25,27 @@ sagar@github:~$ cat interests.txt
 sagar@github:~$ ls projects/
 > Graph-Mentor/  CipherBox/  ScreenBridge/  HaziriBook/  Astronomy-Hackathon/
  
-sagar@github:~$ echo "Always building something new 🚀"
+sagar@github:~$ echo "Always building something new"
 ```
  
 ---
  
-## 🔥 Streak and Stats
+## Streak and Stats
  
 <div align="center">
  
-<a href="https://github.com/Sagar-1710"><img src="https://streak-stats.demolab.com/?user=Sagar-1710&theme=radical&hide_border=true&border_radius=15" alt="streak" /></a>
+<a href="https://github.com/Sagar-1710"><img src="https://streak-stats.demolab.com/?user=Sagar-1710&theme=github_dark&hide_border=true&border_radius=15" alt="streak" /></a>
  
 <br/>
  
-<a href="https://github.com/Sagar-1710"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Sagar-1710&show_icons=true&theme=radical&hide_border=true&border_radius=15" alt="stats" /></a>
-<a href="https://github.com/Sagar-1710"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar-1710&layout=compact&theme=radical&hide_border=true&border_radius=15" alt="languages" /></a>
+<a href="https://github.com/Sagar-1710"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Sagar-1710&show_icons=true&theme=github_dark&hide_border=true&border_radius=15" alt="stats" /></a>
+<a href="https://github.com/Sagar-1710"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar-1710&layout=compact&theme=github_dark&hide_border=true&border_radius=15" alt="languages" /></a>
  
 </div>
  
 ---
  
-## 🐍 Snake Eating My Contributions
+## Snake Eating My Contributions
  
 <div align="center">
  
@@ -59,7 +59,7 @@ sagar@github:~$ echo "Always building something new 🚀"
  
 ---
  
-## 🧊 3D Contribution Graph
+## 3D Contribution Graph
  
 <div align="center">
  
@@ -69,7 +69,7 @@ sagar@github:~$ echo "Always building something new 🚀"
  
 ---
  
-## 🛠️ Tech Stack
+## Tech Stack
  
 <div align="center">
  
@@ -79,7 +79,7 @@ sagar@github:~$ echo "Always building something new 🚀"
  
 ---
  
-## 📫 Let's Connect
+## Let's Connect
  
 <div align="center">
  
@@ -89,7 +89,7 @@ sagar@github:~$ echo "Always building something new 🚀"
  
 <br/>
  
-<a href="https://github.com/Sagar-1710"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" width="100%"/></a>
+<a href="https://github.com/Sagar-1710"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="footer" width="100%"/></a>
  
 </div>
  
