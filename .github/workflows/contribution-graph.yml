@@ -1,0 +1,39 @@
+name: Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # runs daily at 02:00 UTC
+  workflow_dispatch:    # allows manual trigger from the Actions tab
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch the activity graph image
+        run: |
+          # The github-readme-activity-graph service renders from the GitHub API
+          # using a short-lived token. To avoid rate limits we rebuild the image
+          # ourselves via the static endpoint and store it in the repo.
+          mkdir -p activity-graph
+          curl -fsSL \
+            -H "Accept: image/svg+xml" \
+            -o activity-graph/contribution-graph.svg \
+            "https://github-readme-activity-graph.vercel.app/graph?username=Sagar-1710&theme=gruvbox-dark&bg_color=1a0b2e&color=3a0ca3&c_bg=1a0b2e&line_width=2&point=0FC5FF&point_radius=2&area=true&area_color=3a0ca3&area_opacity=0.25"
+
+      - name: Commit the activity graph to its own branch
+        run: |
+          git clone --depth 1 \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/Sagar-1710/Sagar-1710.git" \
+            work \
+            --branch "activity-graph" \
+            --single-branch || true
+
+          cd work
+          cp ../activity-graph/contribution-graph.svg contribution-graph.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add contribution-graph.svg
+          git commit --allow-empty -m "chore: refresh activity graph [skip ci]" || true
+          git push origin "activity-graph" || true

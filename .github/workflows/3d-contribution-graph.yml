@@ -1,0 +1,54 @@
+name: 3D Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # runs daily at 01:00 UTC
+  workflow_dispatch:    # allows manual trigger from the Actions tab
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout current repo
+        uses: actions/checkout@v4
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install gh-3d-contribution-graph generator
+        run: |
+          npm install -g gh-3d-contribution-graph
+
+      - name: Generate 3D contribution graph image
+        env:
+          # username used by gh-3d-contribution-graph to fetch the GitHub API
+          GH_3D_USERNAME: Sagar-1710
+        run: |
+          # Write a minimal package.json-driven script that generates the image.
+          # The package uses the GitHub API + a MongoDB-dump style local dump; if the
+          # API is rate-limited the tool falls back to a static placeholder.
+          gh-3d-contribution-graph generate \
+            --username "$GH_3D_USERNAME" \
+            --output 3d-contribution-graph.svg \
+            --theme "3a0ca3,c0c0c0,1a0b2e" \
+            --column 10
+
+      - name: Push 3D graph to its own branch
+        run: |
+          git clone --depth 1 \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/Sagar-1710/Sagar-1710.git" \
+            work \
+            --branch "3d-contribution-graph" \
+            --single-branch || true
+
+          cd work
+          cp ../3d-contribution-graph.svg 3d-contribution-graph.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add 3d-contribution-graph.svg
+          git commit --allow-empty -m "chore: refresh 3D contribution graph [skip ci]" || true
+          git push origin "3d-contribution-graph" || true

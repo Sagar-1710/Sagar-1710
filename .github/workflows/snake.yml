@@ -1,0 +1,41 @@
+name: Snake Generator
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # runs daily at midnight UTC
+  workflow_dispatch:    # allows manual trigger from the Actions tab
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate snake animation
+        uses: Platane/snake-game-action@v1
+        with:
+          github_user_token: ${{ secrets.GITHUB_TOKEN }}
+          repo: Sagar-1710/Sagar-1710
+          branch: &root%2Fsnake
+          output_path: snake.svg
+
+      - name: Commit the generated snake.svg
+        run: |
+          git clone --depth 1 \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/Sagar-1710/Sagar-1710.git" \
+            work \
+            --branch "&root%2Fsnake" \
+            --single-branch
+
+          cd work
+          # The action already committed snake.svg; ensure it exists and is on the branch.
+          if [ -f snake.svg ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add snake.svg
+            git commit --allow-empty -m "chore: refresh snake animation [skip ci]" || true
+            git push origin "&root%2Fsnake"
+          else
+            echo "snake.svg not found after action run"
+            exit 1
+          fi
